@@ -1,0 +1,5 @@
+{
+  "name": "SecureHealth - Birkhoff & AES",
+  "description": "Secure Health Data Retrieval using Birkhoff Interpolation and AES Encryption",
+  "requestFramePermissions": []
+}
